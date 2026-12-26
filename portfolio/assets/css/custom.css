@@ -45,6 +45,6 @@ header.theme-dark .container-btn a.btn:nth-child(2):visited { color: var(--green
 
 .section-selector-1 .col-1 h2 span.highlight { color: var(--green-400) }
 
-
-
-
+/* Keep the menu photo small, like on the other pages */
+nav .brand img { width: auto; max-width: 100%; height: 96px }
+@media (max-width: 767px) { nav .brand img { height: 64px } }

@@ -82,3 +82,6 @@ header.hero-block-js .hero-text-container img {
     overflow: hidden;
     justify-content: space-between;
 }
+
+/* Show the whole menu logo */
+.container-menu a:first-child img { width: auto; height: 56px }

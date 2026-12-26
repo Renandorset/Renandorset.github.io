@@ -66,3 +66,8 @@ p {
     line-height: 1.6;
     margin-bottom: 20px;
 }
+
+/* Smaller headings on phones */
+@media (max-width: 767px) {
+    h1 { font-size: 48px; margin-bottom: 32px; letter-spacing: 2px }
+}
