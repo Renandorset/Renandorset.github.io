@@ -4,10 +4,10 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Renan Barbosa | Full-stack developer</title>
-<meta name="description" content="Renan Barbosa, full-stack developer with a focus on quality assurance. See web design and JavaScript projects, skills and contact details.">
+<meta name="description" content="Renan Barbosa, full-stack developer with a focus on quality assurance. Open his web design and JavaScript projects, or get in touch.">
 <link rel="icon" type="image/png" href="assets/home/favicon.png">
 <link rel="preload" href="assets/home/archivo.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/home/style.css">
+<link rel="stylesheet" href="assets/home/style.css?v=2">
 
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-6GKY4C5HED"></script>
@@ -19,179 +19,145 @@ gtag('config', 'G-6GKY4C5HED');
 </script>
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#work">Skip to content</a>
 
-<nav class="site-nav" aria-label="Main">
-  <div class="wrap">
-    <a class="brand" href="#top"><img src="assets/home/rb-mark.webp" width="294" height="119" alt="">Renan Barbosa</a>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
-    <ul id="menu">
+<header>
+  <nav aria-label="Main">
+    <strong>Renan Barbosa</strong>
+    <ul>
+      <li><a href="#work">Work</a></li>
       <li><a href="#about">About</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#services">Services</a></li>
-      <li><a href="#skills">Skills</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
+  </nav>
+  <div class="intro">
+    <h1>I build software, then I test it.</h1>
+    <p>Full-stack developer and Computer Science graduate, looking for a team that cares about quality as much as I do.</p>
   </div>
-</nav>
-
-<header class="hero" id="top">
-  <div class="wrap">
-    <div>
-      <h1>Full-stack developer with an eye for quality</h1>
-      <p>I'm Renan. I build software from the backend to the user interface, and I test it so that it works reliably for the people who use it.</p>
-      <div class="actions">
-        <a class="btn" href="#projects">View my work</a>
-        <a class="btn line" href="#contact">Get in touch</a>
-      </div>
-      <ul class="social">
-        <li><a href="https://www.linkedin.com/in/renan-de-faria-barbosa-6538a8173/"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></svg>LinkedIn</a></li>
-        <li><a href="https://github.com/Renandorset/"><svg aria-hidden="true" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</a></li>
-      </ul>
-    </div>
-    <div class="windows" aria-hidden="true">
-      <div><img src="assets/home/project-fashion.webp" width="960" height="561" alt=""></div>
-      <div><img src="assets/home/project-hero.webp" width="960" height="561" alt=""></div>
-      <div><img src="assets/home/project-smoothies.webp" width="960" height="561" alt=""></div>
-    </div>
-  </div>
+  <svg class="mark" viewBox="0 0 883 358" role="img" aria-label="RB logo"><path fill-rule="evenodd" d="M64 10H325L428 114H550L538 70H416L362 10H572Q608 10 620 42L652 139Q705 139 738 168L868 304C882 322 872 353 846 353H365L347 292H474L366 175H289L120 353H7L170 175H122Q84 175 73 142L38 38Q34 14 64 10ZM142 70L154 114H306L265 70ZM486 175L594 292H741L632 175Z"/></svg>
 </header>
 
-<main id="main">
-<section id="about">
-  <div class="wrap about">
+<main>
+<section id="work" aria-label="Web design projects">
+  <ul>
+    <li class="on"><a href="portfolio/smoothies/index.html">
+      <img src="assets/home/project-smoothies.webp" width="1280" height="748" alt="">
+      <strong>Smooth Smoothies</strong>
+      <span>A multi-column flexbox layout with a tinted hero image.</span>
+    </a></li>
+    <li><a href="portfolio/fashion/index.html">
+      <img src="assets/home/project-fashion.webp" width="1280" height="748" loading="lazy" alt="">
+      <strong>Snazzy Fashion</strong>
+      <span>A fashion retailer page with a looping background video.</span>
+    </a></li>
+    <li><a href="portfolio/project-hero/index-1.html">
+      <img src="assets/home/project-hero.webp" width="1280" height="748" loading="lazy" alt="">
+      <strong>Hero Block Gallery</strong>
+      <span>Hero blocks with split-screen layouts and duotone images.</span>
+    </a></li>
+    <li><a href="portfolio/crypto-wallet/index.html">
+      <img src="assets/home/project-crypto.webp" width="1280" height="748" loading="lazy" alt="">
+      <strong>Crypto Wallet</strong>
+      <span>A dark, responsive single page for a fictitious crypto wallet.</span>
+    </a></li>
+    <li><a href="portfolio/project-multi-column/index.html">
+      <img src="assets/home/project-multi.webp" width="1280" height="748" loading="lazy" alt="">
+      <strong>Multi-column Layouts</strong>
+      <span>A gallery of responsive multi-column layouts.</span>
+    </a></li>
+    <li><a href="portfolio/store/index.html">
+      <img src="assets/home/project-store.webp" width="1280" height="748" loading="lazy" alt="">
+      <strong>Online Store</strong>
+      <span>A store of web design books with affiliate links to Amazon.</span>
+    </a></li>
+  </ul>
+</section>
+
+<section id="lab">
+  <div class="lab-head">
+    <h2>Ten small things in JavaScript</h2>
     <div>
-      <h2>About me</h2>
-      <p class="lead">I'm a Computer Science graduate from an Irish university with a passion for building and perfecting software.</p>
-      <p>My expertise covers the entire development lifecycle, from creating efficient backends to ensuring a flawless user experience. I focus on quality assurance and process optimization, and I solve complex problems by building well-tested, maintainable solutions.</p>
-      <p>I'm a quick learner and a dedicated team player, always eager to take on new challenges.</p>
-      <p class="open">I'm currently looking for an opportunity to apply my full-stack and quality assurance skills in a forward-thinking team.</p>
+      <p>One of them generates random colours. Try it on this section.</p>
+      <button id="repaint" type="button">Change the colour</button>
+      <output id="colour" for="repaint">#ffd23f</output>
     </div>
-    <img src="assets/home/renan.webp" width="850" height="1000" loading="lazy" alt="Renan Barbosa in a grey blazer, standing beside a large LinkedIn logo">
   </div>
+  <ul>
+    <li><a href="portfolio/js/weather/index.html">Weather for Dublin</a><span>Current weather from a live API</span></li>
+    <li><a href="portfolio/js/movies/index.html">Movies Listing</a><span>Searchable movie titles and posters</span></li>
+    <li><a href="portfolio/js/data-tables/index.html">Data Tables</a><span>A table filled from an array, with removable rows</span></li>
+    <li><a href="portfolio/js/quotes/index.html">Random Quotes</a><span>Inspiring quotations fetched at random</span></li>
+    <li><a href="portfolio/js/calculator-modules/index.html">Calculator</a><span>Code shared through JavaScript modules</span></li>
+    <li><a href="portfolio/js/tip-calculator/index.html">Tip Calculator</a><span>Tips by service level and number of customers</span></li>
+    <li><a href="portfolio/js/image-slideshow/index.html">Image Slideshow</a><span>Photos of Dublin city</span></li>
+    <li><a href="portfolio/js/image-blur-filter/index.html">Image Blur Filter</a><span>Blur controlled with CSS variables</span></li>
+    <li><a href="portfolio/js/counter/index.html">Counter</a><span>A number that changes colour as it moves</span></li>
+    <li><a href="portfolio/js/colours/index.html">Random Colours</a><span>Background colours generated at random</span></li>
+  </ul>
 </section>
 
-<section id="projects" class="tint">
-  <div class="wrap">
-    <h2>Web design projects</h2>
-    <ul class="cards">
-      <li><a href="portfolio/smoothies/index.html">
-        <img src="assets/home/project-smoothies.webp" width="960" height="561" loading="lazy" alt="">
-        <h3>Smooth Smoothies</h3>
-        <p>A multi-column flexbox layout with a tinted hero image.</p>
-      </a></li>
-      <li><a href="portfolio/fashion/index.html">
-        <img src="assets/home/project-fashion.webp" width="960" height="561" loading="lazy" alt="">
-        <h3>Snazzy Fashion</h3>
-        <p>A fashion retailer page with a looping background video.</p>
-      </a></li>
-      <li><a href="portfolio/project-hero/index-1.html">
-        <img src="assets/home/project-hero.webp" width="960" height="561" loading="lazy" alt="">
-        <h3>Hero Block Gallery</h3>
-        <p>Hero blocks with split-screen layouts and duotone images.</p>
-      </a></li>
-      <li><a href="portfolio/crypto-wallet/index.html">
-        <img src="assets/home/project-crypto.webp" width="960" height="561" loading="lazy" alt="">
-        <h3>Crypto Wallet</h3>
-        <p>A dark, responsive single page for a fictitious crypto wallet.</p>
-      </a></li>
-      <li><a href="portfolio/project-multi-column/index.html">
-        <img src="assets/home/project-multi.webp" width="960" height="561" loading="lazy" alt="">
-        <h3>Multi-column Layouts</h3>
-        <p>A gallery of responsive multi-column layouts.</p>
-      </a></li>
-      <li><a href="portfolio/store/index.html">
-        <img src="assets/home/project-store.webp" width="960" height="561" loading="lazy" alt="">
-        <h3>Online Store</h3>
-        <p>A store of web design books with affiliate links to Amazon.</p>
-      </a></li>
-    </ul>
-    <h3 class="sub">JavaScript projects</h3>
-    <ul class="js-list">
-      <li><a href="portfolio/js/weather/index.html"><strong>Weather for Dublin</strong><span>Current weather from a live API</span></a></li>
-      <li><a href="portfolio/js/movies/index.html"><strong>Movies Listing</strong><span>Searchable movie titles and posters</span></a></li>
-      <li><a href="portfolio/js/data-tables/index.html"><strong>Data Tables</strong><span>A table filled from an array, with removable rows</span></a></li>
-      <li><a href="portfolio/js/quotes/index.html"><strong>Random Quotes</strong><span>Inspiring quotations fetched at random</span></a></li>
-      <li><a href="portfolio/js/calculator-modules/index.html"><strong>Calculator</strong><span>Code shared through JavaScript modules</span></a></li>
-      <li><a href="portfolio/js/tip-calculator/index.html"><strong>Tip Calculator</strong><span>Tips by service level and number of customers</span></a></li>
-      <li><a href="portfolio/js/image-slideshow/index.html"><strong>Image Slideshow</strong><span>Photos of Dublin city</span></a></li>
-      <li><a href="portfolio/js/image-blur-filter/index.html"><strong>Image Blur Filter</strong><span>Blur controlled with CSS variables</span></a></li>
-      <li><a href="portfolio/js/counter/index.html"><strong>Counter</strong><span>A number that changes colour as it moves</span></a></li>
-      <li><a href="portfolio/js/colours/index.html"><strong>Random Colours</strong><span>Background colours generated at random</span></a></li>
-    </ul>
-  </div>
-</section>
-
-<section id="services">
-  <div class="wrap">
-    <h2>What I can do for you</h2>
-    <dl class="services">
-      <div><dt>Full-stack development</dt><dd>Web applications from the backend and SQL database through to the interface.</dd></div>
-      <div><dt>Responsive websites</dt><dd>Pages that adapt to phones, tablets and desktops, built with clean HTML, CSS and JavaScript.</dd></div>
-      <div><dt>Quality assurance</dt><dd>Testing and process improvement, so that software is reliable and easy to maintain.</dd></div>
-      <div><dt>API integration</dt><dd>Connections to RESTful services, like the live weather and movie search in my JavaScript projects.</dd></div>
+<section id="about">
+  <img src="assets/home/renan.webp" width="850" height="1000" loading="lazy" alt="Renan Barbosa in a grey blazer, standing beside a large LinkedIn logo">
+  <div>
+    <h2>Hi, I'm the one next to the logo</h2>
+    <p>I'm a Computer Science graduate from an Irish university with a passion for building and perfecting software. I work across the entire development lifecycle, from efficient backends to a flawless user experience.</p>
+    <p>I solve complex problems by building well-tested, maintainable solutions. I'm a quick learner and a dedicated team player, always eager to take on new challenges.</p>
+    <dl>
+      <div><dt>Full-stack development</dt><dd>Python, Java, C# (.NET), SQL</dd></div>
+      <div><dt>Responsive websites</dt><dd>HTML, CSS, JavaScript, TypeScript, Angular, React</dd></div>
+      <div><dt>API integration</dt><dd>RESTful APIs, like the weather and movie projects above</dd></div>
+      <div><dt>Quality assurance</dt><dd>Testing, process optimization, Agile</dd></div>
     </dl>
   </div>
 </section>
 
-<section id="skills" class="dark">
-  <div class="wrap">
-    <h2>Skills and technologies</h2>
-    <div class="skills">
-      <div><h3>Languages</h3><ul>
-        <li><svg aria-hidden="true" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09zm13.09 3.95l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01zm-6.47 14.25l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08z"/></svg>Python</li><li><svg aria-hidden="true" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M11.915 0 11.7.215C9.515 2.4 7.47 6.39 6.046 10.483c-1.064 1.024-3.633 2.81-3.711 3.551-.093.87 1.746 2.611 1.55 3.235-.198.625-1.304 1.408-1.014 1.939.1.188.823.011 1.277-.491a13.389 13.389 0 0 0-.017 2.14c.076.906.27 1.668.643 2.232.372.563.956.911 1.667.911.397 0 .727-.114 1.024-.264.298-.149.571-.33.91-.5.68-.34 1.634-.666 3.53-.604 1.903.062 2.872.39 3.559.704.687.314 1.15.664 1.925.664.767 0 1.395-.336 1.807-.9.412-.563.631-1.33.72-2.24.06-.623.055-1.32 0-2.066.454.45 1.117.604 1.213.424.29-.53-.816-1.314-1.013-1.937-.198-.624 1.642-2.366 1.549-3.236-.08-.748-2.707-2.568-3.748-3.586C16.428 6.374 14.308 2.394 12.13.215zm.175 6.038a2.95 2.95 0 0 1 2.943 2.942 2.95 2.95 0 0 1-2.943 2.943A2.95 2.95 0 0 1 9.148 8.98a2.95 2.95 0 0 1 2.942-2.942zM8.685 7.983a3.515 3.515 0 0 0-.145.997c0 1.951 1.6 3.55 3.55 3.55 1.95 0 3.55-1.598 3.55-3.55 0-.329-.046-.648-.132-.951.334.095.64.208.915.336a42.699 42.699 0 0 1 2.042 5.829c.678 2.545 1.01 4.92.846 6.607-.082.844-.29 1.51-.606 1.94-.315.431-.713.651-1.315.651-.593 0-.932-.27-1.673-.61-.741-.338-1.825-.694-3.792-.758-1.974-.064-3.073.293-3.821.669-.375.188-.659.373-.911.5s-.466.2-.752.2c-.53 0-.876-.209-1.16-.64-.285-.43-.474-1.101-.545-1.948-.141-1.693.176-4.069.823-6.614a43.155 43.155 0 0 1 1.934-5.783c.348-.167.749-.31 1.192-.425zm-3.382 4.362a.216.216 0 0 1 .13.031c-.166.56-.323 1.116-.463 1.665a33.849 33.849 0 0 0-.547 2.555 3.9 3.9 0 0 0-.2-.39c-.58-1.012-.914-1.642-1.16-2.08.315-.24 1.679-1.755 2.24-1.781zm13.394.01c.562.027 1.926 1.543 2.24 1.783-.246.438-.58 1.068-1.16 2.08a4.428 4.428 0 0 0-.163.309 32.354 32.354 0 0 0-.562-2.49 40.579 40.579 0 0 0-.482-1.652.216.216 0 0 1 .127-.03z"/></svg>Java</li><li><b aria-hidden="true">C#</b>C#</li><li><svg aria-hidden="true" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M0 0h24v24H0V0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873-.736-.345-1.554-.585-1.797-1.14-.091-.33-.105-.51-.046-.705.15-.646.915-.84 1.515-.66.39.12.75.42.976.9 1.034-.676 1.034-.676 1.755-1.125-.27-.42-.404-.601-.586-.78-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005-1.14 1.291-.811 3.541.569 4.471 1.365 1.02 3.361 1.244 3.616 2.205.24 1.17-.87 1.545-1.966 1.41-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109 1.74 1.756 6.09 1.666 6.871-1.004.029-.09.24-.705.074-1.65l.046.067zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805 0 1.232.063 2.363-.138 2.711-.33.689-1.18.601-1.566.48-.396-.196-.597-.466-.83-.855-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517.855.51 2.004.675 3.207.405.783-.226 1.458-.691 1.811-1.411.51-.93.402-2.07.397-3.346.012-2.054 0-4.109 0-6.179l.004-.056z"/></svg>JavaScript</li><li><svg aria-hidden="true" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M1.125 0C.502 0 0 .502 0 1.125v21.75C0 23.498.502 24 1.125 24h21.75c.623 0 1.125-.502 1.125-1.125V1.125C24 .502 23.498 0 22.875 0zm17.363 9.75c.612 0 1.154.037 1.627.111a6.38 6.38 0 0 1 1.306.34v2.458a3.95 3.95 0 0 0-.643-.361 5.093 5.093 0 0 0-.717-.26 5.453 5.453 0 0 0-1.426-.2c-.3 0-.573.028-.819.086a2.1 2.1 0 0 0-.623.242c-.17.104-.3.229-.393.374a.888.888 0 0 0-.14.49c0 .196.053.373.156.529.104.156.252.304.443.444s.423.276.696.41c.273.135.582.274.926.416.47.197.892.407 1.266.628.374.222.695.473.963.753.268.279.472.598.614.957.142.359.214.776.214 1.253 0 .657-.125 1.21-.373 1.656a3.033 3.033 0 0 1-1.012 1.085 4.38 4.38 0 0 1-1.487.596c-.566.12-1.163.18-1.79.18a9.916 9.916 0 0 1-1.84-.164 5.544 5.544 0 0 1-1.512-.493v-2.63a5.033 5.033 0 0 0 3.237 1.2c.333 0 .624-.03.872-.09.249-.06.456-.144.623-.25.166-.108.29-.234.373-.38a1.023 1.023 0 0 0-.074-1.089 2.12 2.12 0 0 0-.537-.5 5.597 5.597 0 0 0-.807-.444 27.72 27.72 0 0 0-1.007-.436c-.918-.383-1.602-.852-2.053-1.405-.45-.553-.676-1.222-.676-2.005 0-.614.123-1.141.369-1.582.246-.441.58-.804 1.004-1.089a4.494 4.494 0 0 1 1.47-.629 7.536 7.536 0 0 1 1.77-.201zm-15.113.188h9.563v2.166H9.506v9.646H6.789v-9.646H3.375z"/></svg>TypeScript</li></ul></div>
-      <div><h3>Frameworks</h3><ul>
-        <li><svg aria-hidden="true" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M24 8.77h-2.468v7.565h-1.425V8.77h-2.462V7.53H24zm-6.852 7.565h-4.821V7.53h4.63v1.24h-3.205v2.494h2.953v1.234h-2.953v2.604h3.396zm-6.708 0H8.882L4.78 9.863a2.896 2.896 0 0 1-.258-.51h-.036c.032.189.048.592.048 1.21v5.772H3.157V7.53h1.659l3.965 6.32c.167.261.275.442.323.54h.024c-.04-.233-.06-.629-.06-1.185V7.529h1.372zm-8.703-.693a.868.829 0 0 1-.869.829.868.829 0 0 1-.868-.83.868.829 0 0 1 .868-.828.868.829 0 0 1 .869.829Z"/></svg>.NET</li><li><svg aria-hidden="true" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M16.712 17.711H7.288l-1.204 2.916L12 24l5.916-3.373-1.204-2.916ZM14.692 0l7.832 16.855.814-12.856L14.692 0ZM9.308 0 .662 3.999l.814 12.856L9.308 0Zm-.405 13.93h6.198L12 6.396 8.903 13.93Z"/></svg>Angular</li><li><svg aria-hidden="true" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M14.23 12.004a2.236 2.236 0 0 1-2.235 2.236 2.236 2.236 0 0 1-2.236-2.236 2.236 2.236 0 0 1 2.235-2.236 2.236 2.236 0 0 1 2.236 2.236zm2.648-10.69c-1.346 0-3.107.96-4.888 2.622-1.78-1.653-3.542-2.602-4.887-2.602-.41 0-.783.093-1.106.278-1.375.793-1.683 3.264-.973 6.365C1.98 8.917 0 10.42 0 12.004c0 1.59 1.99 3.097 5.043 4.03-.704 3.113-.39 5.588.988 6.38.32.187.69.275 1.102.275 1.345 0 3.107-.96 4.888-2.624 1.78 1.654 3.542 2.603 4.887 2.603.41 0 .783-.09 1.106-.275 1.374-.792 1.683-3.263.973-6.365C22.02 15.096 24 13.59 24 12.004c0-1.59-1.99-3.097-5.043-4.032.704-3.11.39-5.587-.988-6.38-.318-.184-.688-.277-1.092-.278zm-.005 1.09v.006c.225 0 .406.044.558.127.666.382.955 1.835.73 3.704-.054.46-.142.945-.25 1.44-.96-.236-2.006-.417-3.107-.534-.66-.905-1.345-1.727-2.035-2.447 1.592-1.48 3.087-2.292 4.105-2.295zm-9.77.02c1.012 0 2.514.808 4.11 2.28-.686.72-1.37 1.537-2.02 2.442-1.107.117-2.154.298-3.113.538-.112-.49-.195-.964-.254-1.42-.23-1.868.054-3.32.714-3.707.19-.09.4-.127.563-.132zm4.882 3.05c.455.468.91.992 1.36 1.564-.44-.02-.89-.034-1.345-.034-.46 0-.915.01-1.36.034.44-.572.895-1.096 1.345-1.565zM12 8.1c.74 0 1.477.034 2.202.093.406.582.802 1.203 1.183 1.86.372.64.71 1.29 1.018 1.946-.308.655-.646 1.31-1.013 1.95-.38.66-.773 1.288-1.18 1.87-.728.063-1.466.098-2.21.098-.74 0-1.477-.035-2.202-.093-.406-.582-.802-1.204-1.183-1.86-.372-.64-.71-1.29-1.018-1.946.303-.657.646-1.313 1.013-1.954.38-.66.773-1.286 1.18-1.868.728-.064 1.466-.098 2.21-.098zm-3.635.254c-.24.377-.48.763-.704 1.16-.225.39-.435.782-.635 1.174-.265-.656-.49-1.31-.676-1.947.64-.15 1.315-.283 2.015-.386zm7.26 0c.695.103 1.365.23 2.006.387-.18.632-.405 1.282-.66 1.933-.2-.39-.41-.783-.64-1.174-.225-.392-.465-.774-.705-1.146zm3.063.675c.484.15.944.317 1.375.498 1.732.74 2.852 1.708 2.852 2.476-.005.768-1.125 1.74-2.857 2.475-.42.18-.88.342-1.355.493-.28-.958-.646-1.956-1.1-2.98.45-1.017.81-2.01 1.085-2.964zm-13.395.004c.278.96.645 1.957 1.1 2.98-.45 1.017-.812 2.01-1.086 2.964-.484-.15-.944-.318-1.37-.5-1.732-.737-2.852-1.706-2.852-2.474 0-.768 1.12-1.742 2.852-2.476.42-.18.88-.342 1.356-.494zm11.678 4.28c.265.657.49 1.312.676 1.948-.64.157-1.316.29-2.016.39.24-.375.48-.762.705-1.158.225-.39.435-.788.636-1.18zm-9.945.02c.2.392.41.783.64 1.175.23.39.465.772.705 1.143-.695-.102-1.365-.23-2.006-.386.18-.63.406-1.282.66-1.933zM17.92 16.32c.112.493.2.968.254 1.423.23 1.868-.054 3.32-.714 3.708-.147.09-.338.128-.563.128-1.012 0-2.514-.807-4.11-2.28.686-.72 1.37-1.536 2.02-2.44 1.107-.118 2.154-.3 3.113-.54zm-11.83.01c.96.234 2.006.415 3.107.532.66.905 1.345 1.727 2.035 2.446-1.595 1.483-3.092 2.295-4.11 2.295-.22-.005-.406-.05-.553-.132-.666-.38-.955-1.834-.73-3.703.054-.46.142-.944.25-1.438zm4.56.64c.44.02.89.034 1.345.034.46 0 .915-.01 1.36-.034-.44.572-.895 1.095-1.345 1.565-.455-.47-.91-.993-1.36-1.565z"/></svg>React</li></ul></div>
-      <div><h3>Web</h3><ul>
-        <li><svg aria-hidden="true" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.564-2.438L1.5 0zm7.031 9.75l-.232-2.718 10.059.003.23-2.622L5.412 4.41l.698 8.01h9.126l-.326 3.426-2.91.804-2.955-.81-.188-2.11H6.248l.33 4.171L12 19.351l5.379-1.443.744-8.157H8.531z"/></svg>HTML</li><li><svg aria-hidden="true" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M1.5 0h21l-1.91 21.563L11.977 24l-8.565-2.438L1.5 0zm17.09 4.413L5.41 4.41l.213 2.622 10.125.002-.255 2.716h-6.64l.24 2.573h6.182l-.366 3.523-2.91.804-2.956-.81-.188-2.11h-2.61l.29 3.855L12 19.288l5.373-1.53L18.59 4.414z"/></svg>CSS</li><li><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><path d="M448 80l0 48c0 44.2-100.3 80-224 80S0 172.2 0 128L0 80C0 35.8 100.3 0 224 0S448 35.8 448 80zM393.2 214.7c20.8-7.4 39.9-16.9 54.8-28.6L448 288c0 44.2-100.3 80-224 80S0 332.2 0 288L0 186.1c14.9 11.8 34 21.2 54.8 28.6C99.7 230.7 159.5 240 224 240s124.3-9.3 169.2-25.3zM0 346.1c14.9 11.8 34 21.2 54.8 28.6C99.7 390.7 159.5 400 224 400s124.3-9.3 169.2-25.3c20.8-7.4 39.9-16.9 54.8-28.6l0 85.9c0 44.2-100.3 80-224 80S0 476.2 0 432l0-85.9z"/></svg>SQL</li><li><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512"><path d="M96 0C78.3 0 64 14.3 64 32l0 96 64 0 0-96c0-17.7-14.3-32-32-32zM288 0c-17.7 0-32 14.3-32 32l0 96 64 0 0-96c0-17.7-14.3-32-32-32zM32 160c-17.7 0-32 14.3-32 32s14.3 32 32 32l0 32c0 77.4 55 142 128 156.8l0 67.2c0 17.7 14.3 32 32 32s32-14.3 32-32l0-67.2C297 398 352 333.4 352 256l0-32c17.7 0 32-14.3 32-32s-14.3-32-32-32L32 160z"/></svg>RESTful APIs</li></ul></div>
-      <div><h3>Ways of working</h3><ul>
-        <li><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M152.1 38.2c9.9 8.9 10.7 24 1.8 33.9l-72 80c-4.4 4.9-10.6 7.8-17.2 7.9s-12.9-2.4-17.6-7L7 113C-2.3 103.6-2.3 88.4 7 79s24.6-9.4 33.9 0l22.1 22.1 55.1-61.2c8.9-9.9 24-10.7 33.9-1.8zm0 160c9.9 8.9 10.7 24 1.8 33.9l-72 80c-4.4 4.9-10.6 7.8-17.2 7.9s-12.9-2.4-17.6-7L7 273c-9.4-9.4-9.4-24.6 0-33.9s24.6-9.4 33.9 0l22.1 22.1 55.1-61.2c8.9-9.9 24-10.7 33.9-1.8zM224 96c0-17.7 14.3-32 32-32l224 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-224 0c-17.7 0-32-14.3-32-32zm0 160c0-17.7 14.3-32 32-32l224 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-224 0c-17.7 0-32-14.3-32-32zM160 416c0-17.7 14.3-32 32-32l288 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-288 0c-17.7 0-32-14.3-32-32zM48 368a48 48 0 1 1 0 96 48 48 0 1 1 0-96z"/></svg>Quality assurance</li><li><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><path d="M142.9 142.9c-17.5 17.5-30.1 38-37.8 59.8c-5.9 16.7-24.2 25.4-40.8 19.5s-25.4-24.2-19.5-40.8C55.6 150.7 73.2 122 97.6 97.6c87.2-87.2 228.3-87.5 315.8-1L455 55c6.9-6.9 17.2-8.9 26.2-5.2s14.8 12.5 14.8 22.2l0 128c0 13.3-10.7 24-24 24l-8.4 0c0 0 0 0 0 0L344 224c-9.7 0-18.5-5.8-22.2-14.8s-1.7-19.3 5.2-26.2l41.1-41.1c-62.6-61.5-163.1-61.2-225.3 1zM16 312c0-13.3 10.7-24 24-24l7.6 0 .7 0L168 288c9.7 0 18.5 5.8 22.2 14.8s1.7 19.3-5.2 26.2l-41.1 41.1c62.6 61.5 163.1 61.2 225.3-1c17.5-17.5 30.1-38 37.8-59.8c5.9-16.7 24.2-25.4 40.8-19.5s25.4 24.2 19.5 40.8c-10.8 30.6-28.4 59.3-52.9 83.8c-87.2 87.2-228.3 87.5-315.8 1L57 457c-6.9 6.9-17.2 8.9-26.2 5.2S16 449.7 16 440l0-119.6 0-.7 0-7.6z"/></svg>Agile</li><li><svg aria-hidden="true" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>GitHub</li></ul></div>
-    </div>
-  </div>
-</section>
-
 <section id="contact">
-  <div class="wrap contact">
-    <div>
-      <h2>Get in touch</h2>
-      <p class="lead">Have a project or a role you would like to discuss? Send me a message and I'll get back to you.</p>
-      <p><a href="mailto:renandefariabarbosa@gmail.com">renandefariabarbosa@gmail.com</a></p>
-    </div>
-    <form method="post" action="https://formspree.io/f/moqoogqd">
-      <label for="full_name">Full name</label>
-      <input id="full_name" name="full_name" type="text" autocomplete="name" required>
-      <label for="email_address">Email</label>
-      <input id="email_address" name="email_address" type="email" autocomplete="email" required>
-      <label for="form_message">How can I help you?</label>
-      <textarea id="form_message" name="form_message" rows="5" required></textarea>
-      <button class="btn" type="submit">Send message</button>
-    </form>
+  <div>
+    <h2>Have a project or a role in mind?</h2>
+    <p>Write to me here or by email, and I'll get back to you.</p>
+    <ul>
+      <li><a href="mailto:renandefariabarbosa@gmail.com">renandefariabarbosa@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/renan-de-faria-barbosa-6538a8173/">LinkedIn</a></li>
+      <li><a href="https://github.com/Renandorset/">GitHub</a></li>
+    </ul>
   </div>
+  <form method="post" action="https://formspree.io/f/moqoogqd">
+    <label for="full_name">Full name</label>
+    <input id="full_name" name="full_name" type="text" autocomplete="name" required>
+    <label for="email_address">Email</label>
+    <input id="email_address" name="email_address" type="email" autocomplete="email" required>
+    <label for="form_message">How can I help you?</label>
+    <textarea id="form_message" name="form_message" rows="4" required></textarea>
+    <button type="submit">Send message</button>
+  </form>
 </section>
 </main>
 
 <footer>
-  <div class="wrap">
-    <p>© 2026 Renan Barbosa</p>
-    <ul>
-      <li><a href="https://www.linkedin.com/in/renan-de-faria-barbosa-6538a8173/">LinkedIn</a></li>
-      <li><a href="https://github.com/Renandorset/">GitHub</a></li>
-      <li><a href="privacy.html">Privacy</a></li>
-    </ul>
-  </div>
+  <p>© 2026 Renan Barbosa</p>
+  <a href="privacy.html">Privacy</a>
 </footer>
 
 <script>
-const menuButton = document.querySelector('.menu-btn');
-const menu = document.getElementById('menu');
-function setMenu(open) {
-  menu.classList.toggle('open', open);
-  menuButton.setAttribute('aria-expanded', open);
+// On wide screens, the project under the pointer or keyboard focus fills the stage.
+const projects = [...document.querySelectorAll('#work li')];
+function show(project) {
+  projects.forEach(item => item.classList.toggle('on', item === project));
 }
-menuButton.addEventListener('click', () => setMenu(!menu.classList.contains('open')));
-menu.addEventListener('click', event => { if (event.target.closest('a')) setMenu(false); });
-document.addEventListener('keydown', event => {
-  if (event.key === 'Escape' && menu.classList.contains('open')) { setMenu(false); menuButton.focus(); }
+projects.forEach(item => {
+  item.addEventListener('mouseenter', () => show(item));
+  item.addEventListener('focusin', () => show(item));
+});
+
+// Every colour here keeps the dark text easy to read.
+const colours = ['#ffd23f', '#ff9b85', '#9be564', '#7fd8ff', '#ffb3d9', '#c9b8ff', '#6fe3c4', '#f4f1ea'];
+const lab = document.getElementById('lab');
+const colourName = document.getElementById('colour');
+document.getElementById('repaint').addEventListener('click', () => {
+  const others = colours.filter(colour => colour !== colourName.textContent);
+  const colour = others[Math.floor(Math.random() * others.length)];
+  lab.style.backgroundColor = colour;
+  colourName.textContent = colour;
 });
 </script>
 
@@ -202,7 +168,7 @@ document.addEventListener('keydown', event => {
 window.addEventListener('load', () => {
   if (!window.cookieconsent) return;
   window.cookieconsent.initialise({
-    palette: { popup: { background: '#091827' }, button: { background: '#1af59a' } },
+    palette: { popup: { background: '#1f2224' }, button: { background: '#bfd9e2' } },
     content: { href: 'privacy.html' }
   });
 });
