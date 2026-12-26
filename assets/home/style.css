@@ -117,10 +117,9 @@ footer p { margin: 0; }
 footer a { display: inline-flex; align-items: center; min-height: 44px; }
 
 @media (max-width: 860px) {
-  .hero .wrap, .about, .contact { grid-template-columns: minmax(0, 1fr); }
+  .hero .wrap, .contact { grid-template-columns: minmax(0, 1fr); }
   .cards, .skills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .js-list { grid-template-columns: minmax(0, 1fr); }
-  .about img { max-width: 420px; width: 100%; }
 }
 @media (max-width: 700px) {
   .menu-btn { display: block; }
@@ -129,7 +128,7 @@ footer a { display: inline-flex; align-items: center; min-height: 44px; }
   .site-nav li a { padding: 0; }
 }
 @media (max-width: 560px) {
-  .cards, .services { grid-template-columns: minmax(0, 1fr); }
+  .cards, .services, .about { grid-template-columns: minmax(0, 1fr); }
   .js-list a { grid-template-columns: minmax(0, 1fr); gap: 2px; }
 }
 @media (prefers-reduced-motion: reduce) {
