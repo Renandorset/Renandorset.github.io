@@ -213,7 +213,7 @@ function showMovies(url){
          const image = document.createElement('img');
          const text = document.createElement('h2');
          text.innerHTML = truncateString(`${element.title}`, 20);
-         image.src = IMGPATH + element.poster_path;
+         if (element.poster_path) image.src = IMGPATH + element.poster_path;
          el.appendChild(image);
          el.appendChild(text);
          main.appendChild(el);
