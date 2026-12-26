@@ -7,9 +7,6 @@
     <title>Renan Barbosa | Home Page</title>
     <meta name="description" content="I create digital experiences to promote products, services and events.">
 
-	<!-- Preload large image -->
-    <link rel="preload" href="assets/img/renan1.jpg" as="image">
-
 	<!-- Stylesheets -->
     <link rel="stylesheet" href="https://lunevedy.com/assets/2.0/css/lunevedy.css" />
     <link rel="stylesheet" href="assets/css/custom.css" />
@@ -37,7 +34,8 @@
 
 
     <style>
-        header .col-text h2 { line-height: 2.2 }
+        header .col-text p { font-size: 1.125rem; line-height: 1.7; margin-bottom: 1.25rem }
+        header .col-visual img { max-width: 100%; height: auto }
         .col-1 > h3 { line-height: 2.2 }
     </style>
 
@@ -59,7 +57,7 @@
     <nav class="theme-dark">
 	    <div class="container-menu">
 		    <a href="#" class="brand">
-			    <img src="assets/img/Renan4.jpg" alt="Sample website logo" class="small-logo">
+			    <img src="assets/img/Renan4.jpg" alt="Renan Barbosa, home page" class="small-logo">
 		    </a>
 
 		    <div class="container-menu-links">
@@ -90,12 +88,9 @@
 
     <div class="col-2 col-text">
         <h1>Hi, I'm  <span class="highlight">Renan Barbosa</span></h1>
-        <h2>I'm a Computer Science graduate from an Irish university with a passion for building and perfecting software. My expertise lies in the entire development lifecycle, from creating efficient backends to ensuring a flawless user experience. I focus on quality assurance and process optimization, ensuring every project is not just innovative, but also reliable and impactful.
-
-I'm proficient in a wide range of technologies, including Python, Java, C# (.NET), and JavaScript/TypeScript (Angular, React). I also have a strong foundation in SQL, RESTful APIs, and Agile methodologies. My approach is to solve complex problems by building well-tested, maintainable, and efficient solutions.
-
-I'm a quick learner and a dedicated team player, always eager to take on new challenges. I'm currently looking for an opportunity to apply my full-stack and quality assurance skills to help a forward-thinking team build high-quality software.
-
+        <p>I'm a Computer Science graduate from an Irish university with a passion for building and perfecting software. My expertise lies in the entire development lifecycle, from creating efficient backends to ensuring a flawless user experience. I focus on quality assurance and process optimization, ensuring every project is not just innovative, but also reliable and impactful.</p>
+        <p>I'm proficient in a wide range of technologies, including Python, Java, C# (.NET), and JavaScript/TypeScript (Angular, React). I also have a strong foundation in SQL, RESTful APIs, and Agile methodologies. My approach is to solve complex problems by building well-tested, maintainable, and efficient solutions.</p>
+        <p>I'm a quick learner and a dedicated team player, always eager to take on new challenges. I'm currently looking for an opportunity to apply my full-stack and quality assurance skills to help a forward-thinking team build high-quality software.</p>
 
     <div class="container-btn">
 			<a href="portfolio/index.html" class="btn btn-solid btn-pill"><span>View my work</span><i class="fas fa-shopping-cart"></i></a><a href="contact/index.html" class="btn btn-outline btn-pill"><span>Get in touch</span><i class="fas fa-arrow-right"></i></a>
@@ -105,7 +100,10 @@ I'm a quick learner and a dedicated team player, always eager to take on new cha
 
     <div class="col-2 col-visual">
         <figure>
-            <img src="assets/img/Logo_New.jpeg" alt="Placeholder image">
+            <picture>
+                <source srcset="assets/img/renan-linkedin.webp" type="image/webp">
+                <img src="assets/img/Logo_New.jpeg" alt="Renan Barbosa standing next to a large LinkedIn logo" width="1200" height="1600" fetchpriority="high">
+            </picture>
         </figure>
     </div>
 
@@ -152,7 +150,7 @@ I'm a quick learner and a dedicated team player, always eager to take on new cha
     
                 <div class="col-3">
                     <figure class="photos-zoom photos-brightness" style="overflow: hidden;">
-                        <a href="portfolio/smoothies/index.html"><img src="assets/img/project-smoothie.jpg" alt="Placeholder image"></a>
+                        <a href="portfolio/smoothies/index.html"><img src="assets/img/project-smoothie.jpg" alt="Smoothies project"></a>
                     </figure>
                     <h3>Smooth Smoothies</h3>
                     <p>A multi-column, flexbox-based page layout and hero image with a tinted overlay.</p>
