@@ -234,5 +234,23 @@
         });
         </script>
 
+    <!-- Some browsers block autoplay: start the video on the first interaction instead -->
+    <script>
+    (function () {
+        var video = document.querySelector('.background-video');
+        var events = ['pointerdown', 'keydown', 'touchstart'];
+        function start() {
+            video.muted = true;
+            var attempt = video.play();
+            if (attempt) attempt.then(stopWaiting).catch(function () {});
+        }
+        function stopWaiting() {
+            events.forEach(function (name) { document.removeEventListener(name, start); });
+        }
+        events.forEach(function (name) { document.addEventListener(name, start); });
+        start();
+    })();
+    </script>
+
 </body>
 </html>
