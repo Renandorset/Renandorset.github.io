@@ -55,3 +55,6 @@ a:hover, a:focus, a:active {
     color: #f26f21;
     border-bottom: solid 2px blue;
 }
+
+/* Keep photos inside the screen on phones */
+img { max-width: 100%; height: auto }

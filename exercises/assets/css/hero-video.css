@@ -242,3 +242,10 @@ body {
     opacity: 1;
   }
 }
+
+/* Fit the heading on phones */
+@media (max-width: 767px) {
+  .hero-text-container h1 {
+    font-size: 40px;
+  }
+}
